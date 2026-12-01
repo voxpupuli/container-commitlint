@@ -1,6 +1,6 @@
 # Vox Pupuli Commitlint Container
 
-[![CI](https://github.com/voxpupuli/container-commitlint/actions/workflows/ci.yaml/badge.svg)](https://github.com/voxpupuli/container-commitlint/actions/workflows/ci.yaml)
+[![CI](https://github.com/voxpupuli/container-commitlint/actions/workflows/ci.yml/badge.svg)](https://github.com/voxpupuli/container-commitlint/actions/workflows/ci.yml)
 [![License](https://img.shields.io/github/license/voxpupuli/container-commitlint.svg)](https://github.com/voxpupuli/container-commitlint/blob/main/LICENSE)
 [![Sponsored by betadots GmbH](https://img.shields.io/badge/Sponsored%20by-betadots%20GmbH-blue.svg)](https://www.betadots.de)
 
