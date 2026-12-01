@@ -1,5 +1,6 @@
 FROM docker.io/library/node:26-alpine AS base
 
+# renovate: datasource=npm versioning=semver
 ARG NPM_VERSION=12.0.1
 
 RUN npm install --global "npm@${NPM_VERSION}" \
