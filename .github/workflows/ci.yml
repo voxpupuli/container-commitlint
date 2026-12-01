@@ -50,6 +50,10 @@ jobs:
           tags: 'ci/commitlint:${{ github.sha }}'
           push: false
 
+      - name: Test image
+        run: |
+          docker run --rm ci/commitlint:${{ github.sha }} --version
+
   tests:
     name: Test suite
     if: always()
